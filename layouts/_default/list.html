@@ -1,0 +1,11 @@
+{{ define "main" }}
+<header class="page-head">
+  <h1>{{ .Title }}</h1>
+  {{ with .Content }}<div class="lead">{{ . }}</div>{{ end }}
+</header>
+{{- if .Pages }}
+<div class="grid">{{ range .Pages }}{{ partial "card.html" . }}{{ end }}</div>
+{{- else }}
+<p class="muted">Nothing here yet.</p>
+{{- end }}
+{{ end }}

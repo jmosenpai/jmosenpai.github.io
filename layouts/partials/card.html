@@ -1,0 +1,11 @@
+<article class="card">
+  <a href="{{ .RelPermalink }}">
+    {{- with .Params.image }}<img src="{{ strings.TrimPrefix "/" . | relURL }}" alt="" loading="lazy">{{ end }}
+    <div class="card-body">
+      {{- with .Params.categories }}<p class="kicker">{{ index . 0 }}</p>{{ end }}
+      <h3>{{ .Title }}</h3>
+      <p>{{ .Description | default .Summary | plainify }}</p>
+      <p class="meta">{{ .Date.Format "2 January 2006" }} · {{ .ReadingTime }} min read</p>
+    </div>
+  </a>
+</article>

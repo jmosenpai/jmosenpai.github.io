@@ -1,0 +1,4 @@
+{{- $u := .Destination -}}
+{{- $ext := or (hasPrefix $u "http://") (hasPrefix $u "https://") -}}
+{{- if hasPrefix $u "/" }}{{ $u = strings.TrimPrefix "/" $u | relURL }}{{ end -}}
+<a href="{{ $u }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if $ext }} rel="noopener"{{ end }}>{{ .Text | safeHTML }}</a>

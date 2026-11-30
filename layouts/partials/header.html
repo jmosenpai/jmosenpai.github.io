@@ -1,0 +1,10 @@
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="{{ "" | relURL }}">{{ partial "mark.html" . }}<span>JMO Senpai</span></a>
+    <nav>
+      {{- range site.Menus.main }}
+      <a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a>
+      {{- end }}
+    </nav>
+  </div>
+</header>

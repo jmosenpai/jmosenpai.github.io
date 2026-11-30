@@ -1,0 +1,40 @@
+# JMO Senpai blog. The deploy workflow sets baseURL from GitHub Pages,
+# so this value only matters for local builds.
+baseURL = "https://jamalmoutaib.github.io/jmosenpai.github.io/"
+locale = "en"
+title = "JMO Senpai"
+enableRobotsTXT = true
+summaryLength = 40
+
+[params]
+  description = "Real outages, taken apart calmly: what broke, why, and what it teaches."
+  tagline = "Every outage is a lesson."
+  author = "JMO Senpai"
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+[menus]
+  [[menus.main]]
+    name = "Articles"
+    pageRef = "/articles"
+    weight = 10
+  [[menus.main]]
+    name = "About"
+    pageRef = "/about"
+    weight = 20
+
+[markup.goldmark.renderer]
+  unsafe = false
+
+[markup.highlight]
+  noClasses = false
+  style = "github-dark"
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+
+[markup.goldmark.parser]
+  wrapStandAloneImageWithinParagraph = false

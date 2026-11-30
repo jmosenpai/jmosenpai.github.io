@@ -1,0 +1,15 @@
+{{ define "main" }}
+<article class="post">
+  <header class="post-head">
+    {{- with .Params.categories }}<p class="kicker">{{ index . 0 }}</p>{{ end }}
+    <h1>{{ .Title }}</h1>
+    {{- if .IsPage }}{{ if ne .Section "" }}{{ if eq .Section "articles" }}
+    <p class="meta">{{ .Date.Format "2 January 2006" }} · {{ .ReadingTime }} min read · {{ site.Params.author }}</p>
+    {{- end }}{{ end }}{{ end }}
+  </header>
+  <div class="prose">{{ .Content }}</div>
+  {{- with .Params.tags }}
+  <p class="tags">{{ range . }}<a href="{{ (printf "tags/%s/" (urlize .)) | relURL }}">#{{ . }}</a>{{ end }}</p>
+  {{- end }}
+</article>
+{{ end }}
