@@ -1,6 +1,6 @@
 # JMO Senpai blog. The deploy workflow sets baseURL from GitHub Pages,
 # so this value only matters for local builds.
-baseURL = "https://jamalmoutaib.github.io/jmosenpai.github.io/"
+baseURL = "https://jmosenpai.github.io/"
 locale = "en"
 title = "JMO Senpai"
 enableRobotsTXT = true
