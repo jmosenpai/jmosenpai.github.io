@@ -9,8 +9,6 @@ Each article goes with a video on the JMO Senpai YouTube channel. The article is
 
 ## How the articles are made
 
-- **Facts come from primary sources:** the company's own post-mortem, independent measurements, and the standards themselves. Every article lists them at the end.
-- **Scenarios are labelled.** When an article uses a made-up example to explain a point, it says so.
-- **No hype.** No "the internet is broken" headlines. Outages happen to careful teams too; the point is to learn from them.
+Every fact comes from a primary source, usually the company's own post-mortem, independent measurements or the standards themselves, and each article lists them at the end. When an article uses a made-up example to explain a point, it says so. And no hype: outages happen to careful teams too, and the point is to learn from them.
 
 *Every outage is a lesson.*
