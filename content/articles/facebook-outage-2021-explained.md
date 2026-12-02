@@ -1,7 +1,7 @@
 ---
 title: "Facebook Outage 2021 Explained: How One Command Took It Off the Internet"
 date: 2026-12-02T14:00:00+00:00
-draft: true
+draft: false
 description: "How a maintenance command, a bug in a safety tool and a DNS health rule took Facebook, Instagram and WhatsApp offline for about six hours on October 4, 2021."
 tags: ["outages", "bgp", "dns", "incident-lessons"]
 categories: ["Internet Disasters"]
@@ -13,7 +13,7 @@ On October 4, 2021, Facebook, Instagram and WhatsApp disappeared for about six h
 
 Here's how that happened, step by step, and what anyone who runs systems can take from it.
 
-{{< youtube VIDEO_ID >}}
+{{< youtube E5Hhho8HRHg >}}
 
 ## What did the world actually see?
 
@@ -134,4 +134,3 @@ Facebook's engineers didn't avoid the outage. But because they'd practiced failu
 
 *Every outage is a lesson. — JMO Senpai*
 
-<!-- Before publishing: Replace VIDEO_ID with the YouTube video ID. -->
