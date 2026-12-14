@@ -126,7 +126,6 @@ But engineers don't fix a fragile network by asking the router to try harder. Th
 
 What's the single point of failure in one of your plans for next year, and what would its backup be?
 
-*Next week: a single point of failure at world scale. One file, one update, and 8.5 million Windows devices affected, by Microsoft's estimate.*
 
 ## Sources
 
