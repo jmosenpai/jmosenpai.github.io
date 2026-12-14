@@ -7,8 +7,8 @@ enableRobotsTXT = true
 summaryLength = 40
 
 [params]
-  description = "Real outages, taken apart calmly: what broke, why, and what it teaches."
-  tagline = "Every outage is a lesson."
+  description = "Documentaries and explainers about internet outages, how networks and the cloud really work, and the engineering lessons behind them, for work and for life."
+  tagline = "Every path is a lesson."
   # word of the tagline shown in the fix colour, underlined (Look D headline rule)
   taglineKey = "lesson"
   author = "JMO Senpai"

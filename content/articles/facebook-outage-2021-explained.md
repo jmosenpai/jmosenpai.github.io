@@ -132,5 +132,7 @@ Facebook's engineers didn't avoid the outage. But because they'd practiced failu
 
 ---
 
-*Every outage is a lesson. — JMO Senpai*
+The narration in the video uses an AI voice (Google Gemini text-to-speech); the diagrams are original animations, and the stock footage is from Mixkit.
+
+*Every path is a lesson. — JMO Senpai*
 

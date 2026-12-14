@@ -3,8 +3,8 @@ title: "Design Your Year Like a Network, Not a Resolution"
 date: 2026-12-16T14:00:00+00:00
 draft: true
 description: "A network engineer's design review of a New Year's resolution: find the single point of failure, add a failover with an if-then plan, check it weekly, and degrade instead of dying. With what the research says."
-tags: ["redundancy", "vrrp", "goals", "if-then-plans", "learning-in-public"]
-categories: ["Learning in Public"]
+tags: ["redundancy", "vrrp", "goals", "if-then-plans", "personal-growth"]
+categories: ["Personal Growth & Meaning"]
 slug: "design-your-year-like-a-network"
 image: "/images/e003/still-01.png"
 ---

@@ -1,6 +1,6 @@
 {{ define "main" }}
 <section class="hero">
-  <p class="kicker">{{ partial "mark.html" . }} Internet disasters, explained</p>
+  <p class="kicker">{{ partial "mark.html" . }} Technology, the Internet &amp; the People Behind It</p>
   <h1>{{ replace site.Params.tagline site.Params.taglineKey (printf "<span class=\"key\">%s</span>" site.Params.taglineKey) | safeHTML }}</h1>
   <p class="lead">{{ site.Params.description }}</p>
   {{ .Content }}
