@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#202A35" stroke="#FAFAF7" stroke-width="7"/><path d="M16 54H35L44 28 56 76 65 54H84" fill="none" stroke="#FF5A36" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="12 2 636 636" role="img" aria-label="JMO Senpai">
+<circle cx="330" cy="320" r="318" fill="#202A35"/>
+<g transform="translate(330 320) scale(1.0) translate(-320 -304)">
+<path fill="#FAFAF7" d="M158 205L235 160V392L62 452L35 441L158 368Z"/>
+<path fill="#FF5A36" d="M258 145L330 102V440L157 507L130 497L258 425Z"/>
+<path fill="#FAFAF7" d="M350 100L605 247V392L535 432V290L350 183Z"/>
+<path fill="#FAFAF7" d="M352 418L505 330V420L352 512Z"/>
+<path fill="#FF5A36" d="M360 225L488 302L360 380Z"/>
+</g>
+</svg>
