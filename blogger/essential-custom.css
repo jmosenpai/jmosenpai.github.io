@@ -65,3 +65,13 @@ body:not(.item-view) .blog-posts .post-outer-container{padding:26px 28px !import
 footer.footer{border-top:1px solid #3A4654;color:#9AA6B2 !important}
 footer.footer a{color:#9AA6B2 !important}
 @media (prefers-reduced-motion:reduce){*{transition:none !important;animation:none !important}}
+
+/* inspection fixes 2026-12-15: article side margins on phones, label banner, equal card widths */
+@media screen and (max-width:800px){body.item-view .centered-bottom{padding:0 20px !important}}
+.post-filter-message{background:#2A3542 !important;border-radius:16px;color:#DCE2E8 !important}
+.post-filter-message .search-label,.post-filter-message a{color:#27B99A !important}
+.FeaturedPost,.FeaturedPost .widget-content{margin-left:0 !important;margin-right:0 !important;padding-left:0 !important;padding-right:0 !important}
+.centered-top-container.sticky{background:rgba(20,27,35,.94) !important;backdrop-filter:blur(8px)}
+.PopularPosts .post-title,.PopularPosts .post-title a{font-size:24px !important}
+.PopularPosts h3.title{font:700 13px/1 "Plex Mono",monospace !important;letter-spacing:.16em;text-transform:uppercase;color:#9AA6B2 !important}
+#comments iframe{border-radius:16px}
