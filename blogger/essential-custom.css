@@ -29,7 +29,8 @@ a,a:visited{color:#27B99A !important}
 .FeaturedPost article{padding:26px 28px}
 .item-view .blog-posts .post-outer-container{background:transparent !important;box-shadow:none !important;padding:0 !important}
 .post-title,.post-title a{font:800 clamp(26px,4vw,46px)/1.12 "Bricolage","Plex Sans",sans-serif !important;color:#FAFAF7 !important;letter-spacing:-.015em}
-.FeaturedPost .post-title,.FeaturedPost .post-title a{font-size:26px !important}
+body:not(.item-view) .post-title,body:not(.item-view) .post-title a{font-size:26px !important}
+body:not(.item-view) .blog-posts .post-outer-container{padding:26px 28px !important;margin-bottom:26px}
 .post-header,.post-header *,time.published{font:500 14px/1.4 "Plex Mono",monospace !important;color:#9AA6B2 !important}
 .snippet-item,.post-snippet{color:#DCE2E8 !important}
 .snippet-fade{background:none !important}
