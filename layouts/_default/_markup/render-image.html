@@ -1,3 +1,1 @@
-{{- $src := .Destination -}}
-{{- if hasPrefix $src "/" }}{{ $src = strings.TrimPrefix "/" $src | absURL }}{{ end -}}
-<figure><img src="{{ $src }}" alt="{{ .Text }}" loading="lazy">{{ with .Text }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>
+<figure>{{ partial "picture.html" (dict "dest" .Destination "alt" .Text "sizes" "(max-width: 720px) 100vw, 680px" "abs" true) }}{{ with .Text }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>

@@ -47,3 +47,7 @@ summaryLength = 40
   baseName = "blogger"
   isPlainText = false
   notAlternative = true
+
+# YouTube embeds through youtube-nocookie.com: fewer cookies until the viewer presses play (blog review 2026-12-15)
+[privacy.youTube]
+  privacyEnhanced = true

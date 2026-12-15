@@ -1,0 +1,17 @@
+{{- /* One image from static/: WebP (full and 800 px) with the original as fallback, real width/height so the page doesn't jump.
+     Params: dest (site path like /images/e002/still-01.png), alt, sizes, abs (absolute URLs, as articles need for the Blogger copy). */ -}}
+{{- $dest := .dest -}}
+{{- if not (hasPrefix $dest "/") }}<img src="{{ $dest }}" alt="{{ .alt }}" loading="lazy" decoding="async">
+{{- else -}}
+  {{- $path := strings.TrimPrefix "/" $dest -}}
+  {{- $base := strings.TrimSuffix (path.Ext $path) $path -}}
+  {{- $src := cond .abs (absURL $path) (relURL $path) -}}
+  {{- $full := printf "%s.webp" $base }}{{ $half := printf "%s-800.webp" $base -}}
+  {{- $full = cond .abs (absURL $full) (relURL $full) }}{{ $half = cond .abs (absURL $half) (relURL $half) -}}
+  {{- $w := 0 }}{{ $h := 0 -}}
+  {{- with imageConfig (printf "static/%s" $path) }}{{ $w = .Width }}{{ $h = .Height }}{{ end -}}
+  {{- $webp := and (fileExists (printf "static/%s.webp" $base)) (fileExists (printf "static/%s-800.webp" $base)) -}}
+  {{- if $webp }}<picture><source type="image/webp" srcset="{{ $half }} 800w, {{ $full }} {{ $w }}w" sizes="{{ .sizes }}">{{ end -}}
+  <img src="{{ $src }}" alt="{{ .alt }}"{{ with $w }} width="{{ . }}" height="{{ $h }}"{{ end }} loading="lazy" decoding="async">
+  {{- if $webp }}</picture>{{ end -}}
+{{- end -}}

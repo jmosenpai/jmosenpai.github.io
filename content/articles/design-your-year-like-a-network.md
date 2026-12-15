@@ -15,7 +15,7 @@ Week three, the schedule changes. Night shifts. The 6 a.m. slot is gone, and bec
 
 Nothing was wrong with the goal. The design had one path. In networking, we have a name for that.
 
-{{< youtube VIDEO_ID >}}
+{{< youtube id="VIDEO_ID" title="Design Your Year Like a Network, Not a Resolution (video)" loading="lazy" >}}
 
 ![One plan, one link, one router at 6:00 AM: a single point of failure](/images/e003/still-01.png)
 

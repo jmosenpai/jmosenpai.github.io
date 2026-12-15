@@ -1,7 +1,8 @@
+<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap bar">
     <a class="brand" href="{{ "" | relURL }}">{{ partial "mark.html" . }}<span>JMO Senpai</span></a>
-    <nav>
+    <nav aria-label="Main">
       {{- range site.Menus.main }}
       <a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a>
       {{- end }}

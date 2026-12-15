@@ -1,6 +1,6 @@
 <article class="card">
   <a href="{{ .RelPermalink }}">
-    {{- with .Params.image }}<img src="{{ strings.TrimPrefix "/" . | relURL }}" alt="" loading="lazy">{{ end }}
+    {{- with .Params.image }}{{ partial "picture.html" (dict "dest" . "alt" "" "sizes" "(max-width: 720px) 100vw, 520px" "abs" false) }}{{ end }}
     <div class="card-body">
       {{- with .Params.categories }}<p class="kicker">{{ index . 0 }}</p>{{ end }}
       <h3>{{ .Title }}</h3>

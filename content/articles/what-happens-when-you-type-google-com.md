@@ -13,7 +13,7 @@ You type ten characters and press Enter. A moment later, Google is on your scree
 
 In that moment, your request asked several machines for directions, went through your router and your provider, and crossed into Google's own network. This article follows the network half of that trip, hop by hop.
 
-{{< youtube EDWjWOZUOwo >}}
+{{< youtube id="EDWjWOZUOwo" title="What Really Happens When You Type google.com (video)" loading="lazy" >}}
 
 ![The route: your PC, your router, your provider, Google's edge](/images/e002/still-01.png)
 

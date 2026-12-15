@@ -13,7 +13,7 @@ On October 4, 2021, Facebook, Instagram and WhatsApp disappeared for about six h
 
 Here's how that happened, step by step, and what anyone who runs systems can take from it.
 
-{{< youtube E5Hhho8HRHg >}}
+{{< youtube id="E5Hhho8HRHg" title="Facebook Outage 2021 Explained: How One Command Took It Off the Internet (video)" loading="lazy" >}}
 
 ## What did the world actually see?
 
