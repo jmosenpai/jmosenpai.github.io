@@ -1,7 +1,7 @@
 ---
 title: "Design Your Year Like a Network, Not a Resolution"
 date: 2026-12-16T14:00:00+00:00
-draft: true
+draft: false
 description: "A network engineer's design review of a New Year's resolution: find the single point of failure, add a failover with an if-then plan, check it weekly, and degrade instead of dying. With what the research says."
 tags: ["redundancy", "vrrp", "goals", "if-then-plans", "personal-growth"]
 categories: ["Personal Growth & Meaning"]
@@ -15,7 +15,7 @@ Week three, the schedule changes. Night shifts. The 6 a.m. slot is gone, and bec
 
 Nothing was wrong with the goal. The design had one path. In networking, we have a name for that.
 
-{{< youtube id="VIDEO_ID" title="Design Your Year Like a Network, Not a Resolution (video)" loading="lazy" >}}
+{{< youtube id="UHHl9F7yVmc" title="Design Your Year Like a Network, Not a Resolution (video)" loading="lazy" >}}
 
 ![One plan, one link, one router at 6:00 AM: a single point of failure](/images/e003/still-01.png)
 
