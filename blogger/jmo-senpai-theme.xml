@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <!DOCTYPE html>
-<!-- JMO Senpai Blogger theme, Look D (built from the main blog's site.css). Upload in Blogger: Theme > menu > Restore. -->
 <html b:css='false' b:defaultwidgetversion='2' b:layoutsVersion='3' b:responsive='true' b:templateVersion='1.0.0' expr:dir='data:blog.languageDirection' lang='en' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
 <head>
 <meta content='width=device-width, initial-scale=1' name='viewport'/>
 <title><b:if cond='data:view.isSingleItem'><data:view.title.escaped/> · <data:blog.title.escaped/><b:else/><data:blog.title.escaped/></b:if></title>
 <b:include data='blog' name='all-head-content'/>
+<!-- JMO Senpai Blogger theme, Look D, from the main blog's site.css -->
 <link href='https://jmosenpai.github.io/favicon.svg' rel='icon' type='image/svg+xml'/>
 <link as='font' crossorigin='anonymous' href='https://jmosenpai.github.io/fonts/bricolage-grotesque-latin-800-normal.woff2' rel='preload' type='font/woff2'/>
 <b:skin><![CDATA[/* JMO Senpai — Look D, Signal Studio (V2 decision log 2026-12-14).
@@ -151,15 +151,13 @@ body .widget{margin:0}
 <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='2' visible='true'>
 <b:includable id='main'>
   <b:if cond='data:view.isMultipleItems'>
-    <b:if cond='!data:view.isHomepage'><header class='page-head'><h1><b:if cond='data:view.isLabelSearch'><data:view.search.label/><b:else/>Articles</b:if></h1></header></b:if>
-    <b:if cond='data:posts.empty'><p class='empty'>No articles yet. Read them on <a href='https://jmosenpai.github.io/articles/'>jmosenpai.github.io</a>.</p></b:if>
+    <b:if cond='!data:view.isHomepage'><header class='page-head'><h1>Articles</h1></header></b:if>
     <div class='grid'>
     <b:loop values='data:posts' var='post'>
       <article class='card'>
         <a expr:href='data:post.url'>
           <b:if cond='data:post.featuredImage'><img alt='' expr:src='data:post.featuredImage' height='450' loading='lazy' width='800'/></b:if>
           <div class='card-body'>
-            <b:if cond='data:post.labels'><span class='chip'><data:post.labels.first.name/></span></b:if>
             <h3><data:post.title/></h3>
             <p class='meta'><data:post.date/></p>
           </div>
@@ -168,14 +166,13 @@ body .widget{margin:0}
     </b:loop>
     </div>
     <nav aria-label='More articles' class='pager'>
-      <b:if cond='data:newerPageUrl'><a expr:href='data:newerPageUrl'>← Newer</a><b:else/><span/></b:if>
+      <b:if cond='data:newerPageUrl'><a expr:href='data:newerPageUrl'>← Newer</a><b:else/><span></span></b:if>
       <b:if cond='data:olderPageUrl'><a expr:href='data:olderPageUrl'>Older →</a></b:if>
     </nav>
   <b:else/>
     <b:loop values='data:posts' var='post'>
       <article class='post'>
         <header class='post-head'>
-          <b:if cond='data:post.labels'><span class='kicker'><data:post.labels.first.name/></span></b:if>
           <h1><data:post.title/></h1>
           <b:if cond='data:view.isPost'><p class='meta'><data:post.date/> · JMO Senpai</p></b:if>
         </header>
@@ -183,7 +180,7 @@ body .widget{margin:0}
         <b:if cond='data:post.labels'>
           <div class='tags'><b:loop values='data:post.labels' var='label'><a expr:href='data:label.url'><data:label.name/></a></b:loop></div>
         </b:if>
-        <b:if cond='data:view.isPost'><div class='comments'><b:include data='post' name='commentPicker'/></div></b:if>
+        <p class='comments'>Questions or corrections? Comment on the <a href='https://www.youtube.com/@jmosenpai'>YouTube video</a> or read the <a href='https://jmosenpai.github.io/articles/'>original article</a>.</p>
       </article>
     </b:loop>
   </b:if>
@@ -194,7 +191,7 @@ body .widget{margin:0}
 <footer class='site-footer'>
   <div class='wrap'>
     <p><svg class="mark" viewBox="12 2 636 636" aria-hidden='true'><circle cx="330" cy="320" r="318" fill="#202A35"/><g transform="translate(330 320) scale(1.0) translate(-320 -304)"><path fill="#FAFAF7" d="M158 205L235 160V392L62 452L35 441L158 368Z"/><path fill="#FF5A36" d="M258 145L330 102V440L157 507L130 497L258 425Z"/><path fill="#FAFAF7" d="M350 100L605 247V392L535 432V290L350 183Z"/><path fill="#FAFAF7" d="M352 418L505 330V420L352 512Z"/><path fill="#FF5A36" d="M360 225L488 302L360 380Z"/></g></svg> <strong>Every path is a lesson.</strong></p>
-    <p class='muted'>© JMO Senpai · <a href='https://jmosenpai.github.io'>jmosenpai.github.io</a> · <a href='https://www.youtube.com/@jmosenpai'>YouTube</a> · <a expr:href='data:blog.homepageUrl + &quot;feeds/posts/default&quot;'>RSS</a></p>
+    <p class='muted'>© JMO Senpai · <a href='https://jmosenpai.github.io'>jmosenpai.github.io</a> · <a href='https://www.youtube.com/@jmosenpai'>YouTube</a> · <a href='https://jmosenpai.blogspot.com/feeds/posts/default'>RSS</a></p>
   </div>
 </footer>
 </body>
