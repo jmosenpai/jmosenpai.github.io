@@ -118,8 +118,14 @@ nav a[aria-current]{box-shadow:inset 0 -3px 0 var(--teal)}
 /* Blogger only */
 body .widget{margin:0}
 .hero .kicker{display:flex;align-items:center}
-.pager{display:flex;justify-content:space-between;margin:0 0 88px;font-weight:600}
-.empty{color:var(--muted);margin-bottom:88px}
+/* Blogger draws the list and pager itself; these style its wrappers */
+.blog-posts:has(.card){display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:26px;margin-bottom:40px}
+.blog-pager{display:flex;justify-content:space-between;gap:20px;margin:0 0 88px;font-weight:600}
+.blog-pager a{padding:12px 0}
+.status-msg-wrap,.status-msg-body{color:var(--muted);margin:0 0 26px}
+.post-outer-container,.post-outer{margin:0}
+.comments{max-width:680px;margin:0 auto 96px}
+.comments .comment-content{color:var(--body)}
 .comments{margin-top:56px;border-top:1px solid var(--line);padding-top:28px;color:var(--body)}
 .comments h3,.comments h4{font:800 22px var(--head);color:var(--text)}
 .comments iframe{background:var(--cream);border-radius:12px}
@@ -147,42 +153,30 @@ body .widget{margin:0}
 </section>
 <h2 class='section-title'>Latest articles</h2>
 </b:if>
-<b:section class='main' id='main' maxwidgets='1' showaddelement='false'>
+<b:section class='main' id='main' showaddelement='false'>
 <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='2' visible='true'>
-<b:includable id='main'>
+<b:includable id='post' var='post'>
   <b:if cond='data:view.isMultipleItems'>
-    <b:if cond='!data:view.isHomepage'><header class='page-head'><h1>Articles</h1></header></b:if>
-    <div class='grid'>
-    <b:loop values='data:posts' var='post'>
-      <article class='card'>
-        <a expr:href='data:post.url'>
-          <b:if cond='data:post.featuredImage'><img alt='' expr:src='data:post.featuredImage' height='450' loading='lazy' width='800'/></b:if>
-          <div class='card-body'>
-            <h3><data:post.title/></h3>
-            <p class='meta'><data:post.date/></p>
-          </div>
-        </a>
-      </article>
-    </b:loop>
-    </div>
-    <nav aria-label='More articles' class='pager'>
-      <b:if cond='data:newerPageUrl'><a expr:href='data:newerPageUrl'>← Newer</a><b:else/><span></span></b:if>
-      <b:if cond='data:olderPageUrl'><a expr:href='data:olderPageUrl'>Older →</a></b:if>
-    </nav>
+    <article class='card'>
+      <a expr:href='data:post.url'>
+        <b:if cond='data:post.featuredImage'><img alt='' expr:src='data:post.featuredImage' height='450' loading='lazy' width='800'/></b:if>
+        <div class='card-body'>
+          <h3><data:post.title/></h3>
+          <p class='meta'><data:post.date/></p>
+        </div>
+      </a>
+    </article>
   <b:else/>
-    <b:loop values='data:posts' var='post'>
-      <article class='post'>
-        <header class='post-head'>
-          <h1><data:post.title/></h1>
-          <b:if cond='data:view.isPost'><p class='meta'><data:post.date/> · JMO Senpai</p></b:if>
-        </header>
-        <div class='prose post-body'><data:post.body/></div>
-        <b:if cond='data:post.labels'>
-          <div class='tags'><b:loop values='data:post.labels' var='label'><a expr:href='data:label.url'><data:label.name/></a></b:loop></div>
-        </b:if>
-        <p class='comments'>Questions or corrections? Comment on the <a href='https://www.youtube.com/@jmosenpai'>YouTube video</a> or read the <a href='https://jmosenpai.github.io/articles/'>original article</a>.</p>
-      </article>
-    </b:loop>
+    <article class='post'>
+      <header class='post-head'>
+        <h1><data:post.title/></h1>
+        <p class='meta'><data:post.date/> · JMO Senpai</p>
+      </header>
+      <div class='prose post-body'><data:post.body/></div>
+      <b:if cond='data:post.labels'>
+        <div class='tags'><b:loop values='data:post.labels' var='label'><a expr:href='data:label.url'><data:label.name/></a></b:loop></div>
+      </b:if>
+    </article>
   </b:if>
 </b:includable>
 </b:widget>
