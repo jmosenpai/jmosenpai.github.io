@@ -6,5 +6,5 @@ Hugo site. Every push to `main` rebuilds and publishes it (`.github/workflows/hu
 - Images: `static/images/<episode>/` (from the episode's `exports/` folder).
 - Local preview: `hugo server -D`, then open http://localhost:1313/
 - Blogger mirror: https://jmosenpai.blogspot.com/ (setup checklist: JMO-SENPAI `04_PRODUCTION_SYSTEM/PLATFORM_SETUP.md` §7).
-- Blogger theme: `blogger/jmo-senpai-theme.xml` (Look D, same styles, fonts and mark as this site; fonts load from this site). Upload in Blogger: Theme → ⋮ → Backup first, then Restore with this file. Not built into the site.
+- Blogger look: Blogger's built-in **Essential** theme plus `blogger/essential-custom.css` (Look D; paste in Theme → Customize → Advanced → Add CSS). `blogger/jmo-senpai-theme.xml` is a full custom theme that Blogger saved but rendered with no posts (2026-12-15); kept for a later try, not in use.
 - Blogger copy: every article also builds `/articles/<slug>/blogger.html` (not linked, `noindex`). Open it on the live site after publish, copy title, labels, search description and body into a new Blogger post (HTML view). Images and links point back to this site, and the post opens and closes with a link to the original.
