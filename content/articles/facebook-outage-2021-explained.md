@@ -6,7 +6,7 @@ description: "How a maintenance command, a bug in a safety tool and a DNS health
 tags: ["outages", "bgp", "dns", "incident-lessons"]
 categories: ["Internet Disasters"]
 slug: "facebook-outage-2021-explained"
-image: "/images/e001/still-01.png"
+image: "/images/e001/thumb-A.jpg"
 ---
 
 On October 4, 2021, Facebook, Instagram and WhatsApp disappeared for about six hours. Nobody hacked them, and their servers didn't crash. Facebook's own network told the rest of the internet that it no longer existed.

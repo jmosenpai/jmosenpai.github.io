@@ -6,7 +6,7 @@ description: "A network engineer's design review of a New Year's resolution: fin
 tags: ["redundancy", "vrrp", "goals", "if-then-plans", "personal-growth"]
 categories: ["Personal Growth & Meaning"]
 slug: "design-your-year-like-a-network"
-image: "/images/e003/still-01.png"
+image: "/images/e003/thumb-A.jpg"
 ---
 
 *Scenario, not a real event:* picture an engineer on January the first. One resolution: run every morning at six.

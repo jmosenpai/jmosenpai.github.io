@@ -6,7 +6,7 @@ description: "Follow a google.com request hop by hop: DNS, ARP and NAT in your r
 tags: ["dns", "arp", "nat", "quic", "how-it-works"]
 categories: ["How It Actually Works"]
 slug: "what-happens-when-you-type-google-com"
-image: "/images/e002/still-01.png"
+image: "/images/e002/thumb-A.jpg"
 ---
 
 You type ten characters and press Enter. A moment later, Google is on your screen.

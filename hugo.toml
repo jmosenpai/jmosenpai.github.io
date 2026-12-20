@@ -12,6 +12,19 @@ summaryLength = 40
   # word of the tagline shown in the fix colour, underlined (Look D headline rule)
   taglineKey = "lesson"
   author = "JMO Senpai"
+  # footer links, in this order (PLATFORM_SETUP: YouTube first). Only JMO Senpai accounts, never personal ones.
+  [[params.social]]
+    name = "YouTube"
+    url = "https://www.youtube.com/@jmosenpai"
+  [[params.social]]
+    name = "Facebook"
+    url = "https://www.facebook.com/jmosenpai/"
+  [[params.social]]
+    name = "Instagram"
+    url = "https://www.instagram.com/jmosenpai/"
+  [[params.social]]
+    name = "TikTok"
+    url = "https://www.tiktok.com/@jmosenpai"
 
 [taxonomies]
   tag = "tags"
