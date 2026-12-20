@@ -1,7 +1,8 @@
 <footer class="site-footer">
   <div class="wrap">
     <p>{{ partial "mark.html" . }} <strong>{{ site.Params.tagline }}</strong></p>
-    {{- with site.Params.social }}<p>{{ range $i, $s := . }}{{ if $i }} · {{ end }}<a href="{{ $s.url }}" rel="me noopener">{{ $s.name }}</a>{{ end }}</p>{{ end }}
+    {{- /* icons: Simple Icons (CC0), assets/icons/<name>.svg */ -}}
+    {{- with site.Params.social }}<p class="social">{{ range $s := . }}<a href="{{ $s.url }}" rel="me noopener" aria-label="{{ $s.name }}" title="{{ $s.name }}">{{ with resources.Get (printf "icons/%s.svg" (lower $s.name)) }}{{ replace .Content "<svg " "<svg aria-hidden=\"true\" focusable=\"false\" " | safeHTML }}{{ else }}{{ $s.name }}{{ end }}</a>{{ end }}</p>{{ end }}
     <p class="muted">© {{ now.Year }} {{ site.Params.author }} · <a href="{{ "index.xml" | relURL }}">RSS</a></p>
   </div>
 </footer>
