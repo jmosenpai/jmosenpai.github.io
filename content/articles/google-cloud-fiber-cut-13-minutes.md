@@ -15,7 +15,7 @@ The cause, according to Google, was a scheduled maintenance job. In 13 minutes, 
 
 Google builds redundancy everywhere: spare routers, in separate rooms. So how does one job take them all down? Everything below comes from Google's own incident report and its later addendum.
 
-{{< youtube id="VIDEO_ID" title="13 Minutes: How One Maintenance Job Took Down Part of Google Cloud (video)" loading="lazy" >}}
+{{< youtube id="-7-C8eAYg9c" title="13 Minutes: How One Maintenance Job Took Down Part of Google Cloud (video)" loading="lazy" >}}
 
 ## The design was a good one
 
