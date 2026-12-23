@@ -1,7 +1,7 @@
 ---
 title: "13 Minutes: How One Maintenance Job Took Down Part of Google Cloud"
 date: 2026-12-23T14:00:00+00:00
-draft: true
+draft: false
 description: "Google's routers were redundant, in separate rooms. On 1 September 2026, one maintenance job still unplugged every fiber path across the affected ones in 13 minutes. What happened, from Google's own report, and what it teaches about redundancy."
 tags: ["google-cloud", "outage", "redundancy", "change-management", "data-center"]
 categories: ["Networking"]
