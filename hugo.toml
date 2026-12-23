@@ -54,13 +54,6 @@ summaryLength = 40
 [markup.goldmark.parser]
   wrapStandAloneImageWithinParagraph = false
 
-# Blogger copy of each article: /articles/<slug>/blogger.html (outputs set in content/articles/_index.md)
-[outputFormats.blogger]
-  mediaType = "text/html"
-  baseName = "blogger"
-  isPlainText = false
-  notAlternative = true
-
 # YouTube embeds through youtube-nocookie.com: fewer cookies until the viewer presses play (blog review 2026-12-15)
 [privacy.youTube]
   privacyEnhanced = true
