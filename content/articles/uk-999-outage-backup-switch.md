@@ -1,7 +1,7 @@
 ---
 title: "The UK's 999 Outage: How Switching to the Backup Made It Worse"
 date: 2026-12-30T14:00:00+00:00
-draft: true
+draft: false
 type: "INCIDENT"
 description: "On 25 June 2023 the UK's 999 service was disrupted for about 10.5 hours. The worst hour came during the recovery. What happened, from the reports by BT, the UK government and Ofcom, and why a backup is a procedure, not a box."
 tags: ["999", "outage", "failover", "disaster-recovery", "incident-response"]
@@ -20,7 +20,7 @@ The disruption that day lasted about ten and a half hours, from 06:24 to 16:56. 
 
 Three official reports explain how, almost minute by minute: BT's own review (June 2023), the UK government's post-incident review (March 2024) and Ofcom's decision (July 2024).
 
-{{< youtube id="VIDEO_ID" title="The UK's 999 Outage: How Switching to the Backup Made It Worse (video)" loading="lazy" >}}
+{{< youtube id="HVr0AZKYmBE" title="The UK's 999 Outage: How Switching to the Backup Made It Worse (video)" loading="lazy" >}}
 
 ![The day on one line: 06:24 to 16:56 disrupted, and the one hour of total outage just after the 07:25 decision](/images/v2-e005/still-02.png)
 
