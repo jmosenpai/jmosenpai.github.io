@@ -1,7 +1,7 @@
 ---
 title: "YouTube's \"Not Interested\" Button: Two Studies, Two Answers"
 date: 2026-12-31T18:00:00+00:00
-draft: true
+draft: false
 type: "EXPLAINED"
 description: "One study found YouTube's \"Not interested\" button prevented about 11% of unwanted videos. Another found it cut a topic by 88%. Why both can be true, and a ten-minute clean-up for your feed."
 tags: ["youtube", "recommendations", "not-interested", "watch-history", "feed"]
@@ -18,7 +18,7 @@ Does it do anything? Two studies tested that button. One found it prevented abou
 
 One says the button hardly helps. The other says it almost clears a topic off the homepage. You can believe both, and the reason tells you how to use it.
 
-{{< youtube id="VIDEO_ID" title="YouTube's Not Interested Button: Two Studies, Two Answers (video)" loading="lazy" >}}
+{{< youtube id="_72MSRuQp6c" title="YouTube's Not Interested Button: Two Studies, Two Answers (video)" loading="lazy" >}}
 
 ## Why doesn't your feed know your goal?
 
