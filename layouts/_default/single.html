@@ -1,6 +1,7 @@
 {{ define "main" }}
 <article class="post">
   <header class="post-head">
+    {{- with .Params.type }}<p class="kicker type">{{ . }}</p>{{ end }}
     {{- with .Params.categories }}<p class="kicker">{{ index . 0 }}</p>{{ end }}
     <h1>{{ .Title }}</h1>
     {{- if .IsPage }}{{ if ne .Section "" }}{{ if eq .Section "articles" }}
