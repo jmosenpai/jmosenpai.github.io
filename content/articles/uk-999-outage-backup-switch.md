@@ -1,5 +1,5 @@
 ---
-title: "The UK's 999 Outage: How Switching to the Backup Made It Worse"
+title: "The UK's 999 Outage: How the Backup Made It Worse"
 date: 2026-12-30T14:00:00+00:00
 draft: false
 type: "INCIDENT"
@@ -20,7 +20,7 @@ The disruption that day lasted about ten and a half hours, from 06:24 to 16:56. 
 
 Three official reports explain how, almost minute by minute: BT's own review (June 2023), the UK government's post-incident review (March 2024) and Ofcom's decision (July 2024).
 
-{{< youtube id="HVr0AZKYmBE" title="The UK's 999 Outage: How Switching to the Backup Made It Worse (video)" loading="lazy" >}}
+{{< youtube id="HVr0AZKYmBE" title="The UK's 999 Outage: How the Backup Made It Worse (video)" loading="lazy" >}}
 
 ![The day on one line: 06:24 to 16:56 disrupted, and the one hour of total outage just after the 07:25 decision](/images/v2-e005/still-02.png)
 

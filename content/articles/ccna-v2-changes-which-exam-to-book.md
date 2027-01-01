@@ -1,5 +1,5 @@
 ---
-title: "The New CCNA Starts 3 February: Book v1.1 or Wait for v2.0?"
+title: "CCNA 2027: Should You Take the Old or New 200-301 Exam?"
 date: 2026-12-20T14:00:00+00:00
 draft: false
 description: "CCNA v2.0 replaces v1.1 on 3 February 2027, under the same exam code. What changed, read from Cisco's own outlines, and how to decide which exam to book."
@@ -19,7 +19,7 @@ The short answer:
 - **Just starting?** My opinion: study for v2.0.
 - **Somewhere in between?** Take a practice test under real conditions, and let the score decide.
 
-{{< youtube id="9MlfjWra_w0" title="The New CCNA Starts 3 February: Book v1.1 or Wait for v2.0? (video)" loading="lazy" >}}
+{{< youtube id="9MlfjWra_w0" title="CCNA 2027: Should You Take the Old or New 200-301 Exam? (video)" loading="lazy" >}}
 
 ![2 February 2027 is the last day for v1.1; 3 February is the first day for v2.0, with the same exam code](/images/v2-e002/still-01.png)
 

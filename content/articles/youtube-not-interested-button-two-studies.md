@@ -1,5 +1,5 @@
 ---
-title: "YouTube's \"Not Interested\" Button: Two Studies, Two Answers"
+title: "YouTube's \"Not Interested\" Button: Does It Actually Work?"
 date: 2026-12-31T18:00:00+00:00
 draft: false
 type: "EXPLAINED"
@@ -18,7 +18,7 @@ Does it do anything? Two studies tested that button. One found it prevented abou
 
 One says the button hardly helps. The other says it almost clears a topic off the homepage. You can believe both, and the reason tells you how to use it.
 
-{{< youtube id="_72MSRuQp6c" title="YouTube's Not Interested Button: Two Studies, Two Answers (video)" loading="lazy" >}}
+{{< youtube id="_72MSRuQp6c" title="YouTube's Not Interested Button: Does It Actually Work? (video)" loading="lazy" >}}
 
 ## Why doesn't your feed know your goal?
 

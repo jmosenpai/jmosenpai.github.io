@@ -1,5 +1,5 @@
 ---
-title: "Facebook Outage 2021 Explained: How One Command Took It Off the Internet"
+title: "The Day Facebook Disappeared From the Internet"
 date: 2026-12-02T14:00:00+00:00
 draft: false
 description: "How a maintenance command, a bug in a safety tool and a DNS health rule took Facebook, Instagram and WhatsApp offline for about six hours on October 4, 2021."
@@ -13,7 +13,7 @@ On October 4, 2021, Facebook, Instagram and WhatsApp disappeared for about six h
 
 Here's how that happened, step by step, and what anyone who runs systems can take from it.
 
-{{< youtube id="E5Hhho8HRHg" title="Facebook Outage 2021 Explained: How One Command Took It Off the Internet (video)" loading="lazy" >}}
+{{< youtube id="E5Hhho8HRHg" title="The Day Facebook Disappeared From the Internet (video)" loading="lazy" >}}
 
 ## What did the world actually see?
 

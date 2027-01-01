@@ -1,5 +1,5 @@
 ---
-title: "Why Your Wi-Fi Is Slow: Five Suspects and One Test for Each"
+title: "Why Your Wi-Fi Is Slow (It Might Be One Device)"
 date: 2026-12-27T14:00:00+00:00
 draft: false
 description: "Fast next to the router, slow two rooms away. Five causes of slow Wi-Fi, from the provider to one slow device, and a home test that clears or convicts each one."
@@ -19,7 +19,7 @@ This article treats that as a case with five suspects. You test them in order, t
 
 The fifth suspect is the strangest, because it can slow down every other device in the house.
 
-{{< youtube id="123OwvR-d_M" title="Why Your Wi-Fi Is Slow (It's Probably Not Your Internet) (video)" loading="lazy" >}}
+{{< youtube id="123OwvR-d_M" title="Why Your Wi-Fi Is Slow (It Might Be One Device) (video)" loading="lazy" >}}
 
 ## Suspect 1: is it the provider?
 

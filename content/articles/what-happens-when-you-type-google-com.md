@@ -1,5 +1,5 @@
 ---
-title: "What Really Happens When You Type google.com"
+title: "What Happens When You Type google.com? (The Journey Explained)"
 date: 2026-12-09T14:00:00+00:00
 draft: false
 description: "Follow a google.com request hop by hop: DNS, ARP and NAT in your router, your provider, Google's edge network and the QUIC handshake, with three lessons for troubleshooting."
@@ -13,7 +13,7 @@ You type ten characters and press Enter. A moment later, Google is on your scree
 
 In that moment, your request asked several machines for directions, went through your router and your provider, and crossed into Google's own network. This article follows the network half of that trip, hop by hop.
 
-{{< youtube id="EDWjWOZUOwo" title="What Really Happens When You Type google.com (video)" loading="lazy" >}}
+{{< youtube id="EDWjWOZUOwo" title="What Happens When You Type google.com? (The Journey Explained) (video)" loading="lazy" >}}
 
 ![The route: your PC, your router, your provider, Google's edge](/images/e002/still-01.png)
 

@@ -1,5 +1,5 @@
 ---
-title: "13 Minutes: How One Maintenance Job Took Down Part of Google Cloud"
+title: "Google Cloud Had Redundant Networks. One Job Took Them All Down."
 date: 2026-12-23T14:00:00+00:00
 draft: false
 description: "Google's routers were redundant, in separate rooms. On 1 September 2026, one maintenance job still unplugged every fiber path across the affected ones in 13 minutes. What happened, from Google's own report, and what it teaches about redundancy."
@@ -15,7 +15,7 @@ The cause, according to Google, was a scheduled maintenance job. In 13 minutes, 
 
 Google builds redundancy everywhere: spare routers, in separate rooms. So how does one job take them all down? Everything below comes from Google's own incident report and its later addendum.
 
-{{< youtube id="-7-C8eAYg9c" title="13 Minutes: How One Maintenance Job Took Down Part of Google Cloud (video)" loading="lazy" >}}
+{{< youtube id="-7-C8eAYg9c" title="Google Cloud Had Redundant Networks. One Job Took Them All Down. (video)" loading="lazy" >}}
 
 ## The design was a good one
 
